@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Date Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Clock</a>
+    <a href="date.html">Date</a>
+    <a href="greeting.html">Greeting</a>
+</nav>
+
+<div class="box">
+    <h1>Today's Date</h1>
+    <div id="date"></div>
+</div>
+
+<script>
+const now = new Date();
+
+const options = {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric"
+};
+
+document.getElementById("date").innerText =
+    now.toLocaleDateString("en-US", options);
+</script>
+
+</body>
+</html>
